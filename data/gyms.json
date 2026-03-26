@@ -1,0 +1,77 @@
+[
+  {
+    "id": "gym-001",
+    "name": "스포애니 라페스타점",
+    "area": "일산동구",
+    "address": "고양시 일산동구 장항동 856 라페스타 3층",
+    "lat": 37.6584,
+    "lng": 126.7682,
+    "phone": "031-901-7742",
+    "hours": "06:00-23:00",
+    "is24h": false,
+    "priceRange": "5-8만원/월",
+    "tags": ["PT", "자유이용", "주차가능", "샤워실", "그룹운동"],
+    "images": [
+      { "src": "/images/gyms/gym-001/hero.jpg", "alt": "스포애니 라페스타점 메인 운동 공간" },
+      { "src": "/images/gyms/gym-001/interior-1.jpg", "alt": "유산소 구역 러닝머신 12대 배치" },
+      { "src": "/images/gyms/gym-001/interior-2.jpg", "alt": "프리웨이트 구역 전경" }
+    ],
+    "equipment": ["러닝머신 12대", "스미스머신 3대", "케이블머신 4대", "레그프레스 2대", "덤벨 2-50kg", "바벨 세트", "인클라인벤치", "딥스/친업 스테이션"],
+    "highlights": [
+      { "title": "유산소 구역", "desc": "러닝머신 12대, 실내자전거 8대, 일립티컬 4대 — 퇴근 시간에도 대기 없이 이용", "imageIndex": 1 },
+      { "title": "프리웨이트 구역", "desc": "덤벨 2~50kg 풀세트, 바벨 4개, 스쿼트랙 3대 — 중급자 이상 충분", "imageIndex": 2 }
+    ],
+    "naverUrl": "https://naver.me/example1",
+    "isDemo": true
+  },
+  {
+    "id": "gym-002",
+    "name": "에니타임피트니스 주엽역점",
+    "area": "일산서구",
+    "address": "고양시 일산서구 주엽동 18-2 센트럴프라자 2층",
+    "lat": 37.6712,
+    "lng": 126.7505,
+    "phone": "031-925-0482",
+    "hours": "00:00-24:00",
+    "is24h": true,
+    "priceRange": "6-10만원/월",
+    "tags": ["24시", "무인시스템", "자유이용", "주차가능", "개인락커"],
+    "images": [
+      { "src": "/images/gyms/gym-002/hero.jpg", "alt": "에니타임피트니스 주엽역점 입구" },
+      { "src": "/images/gyms/gym-002/interior-1.jpg", "alt": "최신 머신 구역" },
+      { "src": "/images/gyms/gym-002/interior-2.jpg", "alt": "프리웨이트 존" }
+    ],
+    "equipment": ["러닝머신 8대", "일립티컬 6대", "스미스머신 2대", "케이블크로스오버", "벤치프레스 3대", "덤벨 2-40kg", "레그컬/레그익스텐션", "랫풀다운"],
+    "highlights": [
+      { "title": "24시간 무인 운영", "desc": "새벽·심야 운동 가능, QR 출입 시스템으로 원하는 시간에 자유롭게", "imageIndex": 1 },
+      { "title": "프리웨이트 존", "desc": "해머스트렝스 장비 + 덤벨 풀세트, 넓은 스트레칭 공간 별도 확보", "imageIndex": 2 }
+    ],
+    "naverUrl": "https://naver.me/example2",
+    "isDemo": true
+  },
+  {
+    "id": "gym-003",
+    "name": "파워짐 행신점",
+    "area": "덕양구",
+    "address": "고양시 덕양구 행신동 987 행신역프라자 B1층",
+    "lat": 37.6132,
+    "lng": 126.8341,
+    "phone": "031-962-3356",
+    "hours": "05:30-23:30",
+    "is24h": false,
+    "priceRange": "4-7만원/월",
+    "tags": ["PT", "자유이용", "GX", "샤워실", "사우나"],
+    "images": [
+      { "src": "/images/gyms/gym-003/hero.jpg", "alt": "파워짐 행신점 메인 홀" },
+      { "src": "/images/gyms/gym-003/interior-1.jpg", "alt": "GX룸 그룹 수업 공간" },
+      { "src": "/images/gyms/gym-003/interior-2.jpg", "alt": "웨이트 트레이닝 구역" }
+    ],
+    "equipment": ["러닝머신 10대", "실내자전거 6대", "스미스머신 2대", "레그프레스 2대", "랫풀다운 2대", "덤벨 2-40kg", "케이블머신 2대", "치닝디핑"],
+    "highlights": [
+      { "title": "GX룸", "desc": "요가·필라테스·스피닝 수업 주 5회 무료 제공, 초보자 환영", "imageIndex": 1 },
+      { "title": "웨이트 구역", "desc": "초보자 친화적 머신 배치 + PT 트레이너 상주, 운동 동선 최적화", "imageIndex": 2 }
+    ],
+    "naverUrl": "https://naver.me/example3",
+    "isDemo": true
+  }
+]
